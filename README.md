@@ -20,7 +20,7 @@ cat /output/entry.txt
 
 ## The line
 
-> I outsourced the deadline to a future version of myself, and he just quit.
+> I delegated it to a smarter model, which delegated it to a smarter model, which is still thinking.
 
 ## License
 
